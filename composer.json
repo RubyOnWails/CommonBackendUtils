@@ -1,0 +1,14 @@
+{
+    "name": "common/backend-utils",
+    "description": "Common utilities for backends",
+    "type": "library",
+    "license": "MIT",
+    "autoload": {
+        "psr-4": {
+            "CommonBackendUtils\\": ""
+        }
+    },
+    "require": {
+        "php": ">=8.2"
+    }
+}
